@@ -117,9 +117,7 @@
     box.style.top = top + 'px';
     box.style.width = Math.max(1, right - left) + 'px';
     box.style.height = Math.max(1, bottom - top) + 'px';
-    const darkHeader = layer.parentElement.matches('.site-header') &&
-      (line.element.closest('nav') || layer.parentElement.dataset.tone !== 'accent');
-    if (darkHeader) box.classList.add('reveal-box--dark');
+    if (layer.parentElement.closest('.site-header')) box.classList.add('reveal-box--dark');
     layer.append(box);
 
     const animation = box.animate([

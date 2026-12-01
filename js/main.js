@@ -96,19 +96,13 @@ for (const image of document.querySelectorAll('.asset-image')) {
 }
 
 const header = document.querySelector('.site-header');
-const accentSections = document.querySelectorAll('#hero, #puzzle');
 
-function updateHeaderTone() {
-  const { top, height } = header.getBoundingClientRect();
-  const sampleY = top + height / 2;
-  const overAccent = Array.from(accentSections).some((section) => {
-    const { top, bottom } = section.getBoundingClientRect();
-    return top <= sampleY && bottom > sampleY;
-  });
-  header.dataset.tone = overAccent ? 'accent' : 'dark';
+function updateHeaderShape() {
+  // Use separate thresholds so small scroll changes don't toggle the transition repeatedly.
+  const threshold = header.classList.contains('is-compact') ? 8 : 24;
+  header.classList.toggle('is-compact', window.scrollY > threshold);
 }
 
-updateHeaderTone();
-window.addEventListener('scroll', updateHeaderTone, { passive: true });
-window.addEventListener('resize', updateHeaderTone);
-window.addEventListener('pageshow', updateHeaderTone);
+updateHeaderShape();
+window.addEventListener('scroll', updateHeaderShape, { passive: true });
+window.addEventListener('pageshow', updateHeaderShape);

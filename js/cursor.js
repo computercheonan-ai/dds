@@ -29,18 +29,18 @@
     const target = document.elementFromPoint(x, y);
     const bounds = hero.getBoundingClientRect();
     const onHero = y >= bounds.top && y < bounds.bottom;
-    const onDarkMenu = Boolean(target?.closest('.site-header nav:not([inert])'));
+    const onDarkHeader = Boolean(target?.closest('.site-header'));
     const inLoader = root.classList.contains('is-loading');
     const overControl = target?.closest(clickable);
     const puzzle = target?.closest('#puzzle');
     const onPuzzle = Boolean(target?.closest('.puzzle-board, .puzzle-piece'));
     cursor.dataset.puzzleHint = String(onPuzzle && Boolean(puzzle?.querySelector('.puzzle-stage.is-playable')) &&
       !puzzle.classList.contains('is-complete') && !puzzle.classList.contains('is-dragging'));
-    cursor.dataset.hero = String(onHero && !inLoader && !onDarkMenu);
-    cursor.dataset.darkInk = String(inLoader || (onHero && !onDarkMenu));
+    cursor.dataset.hero = String(onHero && !inLoader && !onDarkHeader);
+    cursor.dataset.darkInk = String(inLoader || (onHero && !onDarkHeader));
     cursor.dataset.expanded = String(inLoader || onHero || Boolean(overControl && !overControl.matches(':disabled, [aria-disabled="true"]')));
 
-    if (onHero && !onDarkMenu && !inLoader && !hintStarted) {
+    if (onHero && !onDarkHeader && !inLoader && !hintStarted) {
       hintStarted = true;
       cursor.classList.add('is-hint-active');
       setTimeout(() => cursor.classList.remove('is-hint-active'), 5000);
