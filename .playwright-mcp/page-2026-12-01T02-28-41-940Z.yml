@@ -1,0 +1,15 @@
+- generic [active] [ref=e1]:
+  - status "전시 불러오는 중" [ref=e2]:
+    - generic [aria-hidden] [ref=e3]:
+      - generic [ref=e4]: "024"
+      - generic [ref=e5]: "%"
+  - img "금동 반가사유상, 삼국" [ref=e6] [cursor=pointer]
+  - img "금동 반가사유상, 삼국" [ref=e7] [cursor=pointer]
+  - img "감산사 석조 미륵보살 입상, 통일신라" [ref=e8] [cursor=pointer]
+  - img "금동 관음보살 좌상, 고려" [ref=e9] [cursor=pointer]
+  - img "금령총 금관, 신라" [ref=e10] [cursor=pointer]
+  - img "서봉총 금관, 신라" [ref=e11] [cursor=pointer]
+  - img "경주 부부총 금귀걸이, 신라" [ref=e12] [cursor=pointer]
+  - img "청자 투각 칠보무늬 향로, 고려" [ref=e13] [cursor=pointer]
+  - img "청자 사자장식 뚜껑 향로, 고려" [ref=e14] [cursor=pointer]
+  - img "국립중앙박물관 상설전시관 역사의 길" [ref=e15]

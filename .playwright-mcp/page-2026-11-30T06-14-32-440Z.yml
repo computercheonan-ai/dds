@@ -1,0 +1,1344 @@
+- generic [active] [ref=e1]:
+  - generic:
+    - generic:
+      - text: SILENCIO
+      - generic: ®
+    - generic:
+      - generic: Visual
+      - generic: Languages
+  - generic [ref=e3]:
+    - generic [ref=e4]: © Welcome to silencio store © Welcome to silencio store
+    - generic [ref=e6]: AUTHENTIC DIGITAL PRODUCTS © SELF SERVICE STORE
+    - generic [ref=e7]: PRODUCTS AVAILABLE 365 DAYS
+    - generic [ref=e8]: VERY LIMITED QUANTITY AVAILABLE
+    - img "barcode" [ref=e10]
+    - generic [ref=e11]: CONSUME RESPONSIBLY
+    - generic [ref=e12]: ONE REF. PRODUCTFOR PROJECT
+    - generic [ref=e13]:
+      - text: HARD WORK WARRANTY
+      - img "information" [ref=e14]
+      - text: NO RETURN POLICY
+    - generic [ref=e15]:
+      - text: featured in
+      - img "mundo" [ref=e16]
+      - text: AWWWARDS, LAUS & WALLAPOP
+    - generic [ref=e17]:
+      - text: NO STANDARD PRICES
+      - img "fire" [ref=e18]
+      - text: TAILOR MADE PROJECTS
+    - generic [ref=e19]:
+      - generic [ref=e20]: Copyright 2023 | SILENCIO © visual languagesall rights reserved
+      - generic [ref=e21]:
+        - generic [ref=e22]: e-mail Copied
+        - text: PORFAVOR@SILENCIO.ES
+        - img "copy" [ref=e24] [cursor=pointer]
+  - link "flecha Selected works":
+    - /url: https://portfolio.silencio.es/
+    - generic [ref=e25] [cursor=pointer]:
+      - img "flecha" [ref=e26]
+      - generic [ref=e27]: Selected works
+  - generic: Click to enter!
+  - generic [ref=e28]:
+    - text: SILENCIO
+    - generic [ref=e29]: 30/11/26
+    - text: "----------------------** DIGITAL PRODUCTS **----------------------BRANDING DIGITAL x1REF: SHH-0001VISUAL LANGUAGES x1REF: SHH-0002INTERACTIVE WEB. x1REF: SHH-0003DISRUPTIVE COMM. x1REF: SHH-0004TOTAL:* SPECIAL PROJECT!**********************Thanks for your visit!"
+    - img "barcode" [ref=e30]
+    - text: "----------------------"
+    - generic [ref=e31]: "General inquiries & new business:"
+    - text: porfavor@silencio.es----------------------
+    - generic [ref=e32]: We love meeting people with whom we can work and share projects. Write to us!
+    - text: buscando@silencio.es
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - img "barcode"
+        - generic:
+          - heading "D i g i t a l p r o d u c t s" [level=1]:
+            - generic:
+              - generic:
+                - generic: D
+                - generic: i
+                - generic: g
+                - generic: i
+                - generic: t
+                - generic: a
+                - generic: l
+            - generic:
+              - generic:
+                - generic: p
+                - generic: r
+                - generic: o
+                - generic: d
+                - generic: u
+                - generic: c
+                - generic: t
+                - generic: s
+          - heading [level=2]
+          - generic:
+            - heading "For contemporary silenciobrands" [level=3]:
+              - text: For contemporary
+              - img "silencio"
+              - text: brands
+          - heading "We craft unique, innovative and memorable digital experiences that strive to push the boundaries and leave a lasting impact through design and interactivity" [level=4]:
+            - generic:
+              - generic: We
+              - generic: craft
+              - generic: unique,
+              - generic: innovative
+              - generic: and
+              - generic: memorable
+              - generic: digital
+              - generic: experiences
+              - generic: that
+              - generic: strive
+              - generic: to
+              - generic: push
+              - generic: the
+              - generic: boundaries
+              - generic: and
+            - generic:
+              - generic: leave
+              - generic: a
+              - generic: lasting
+              - generic: impact
+              - generic: through
+              - generic: design
+              - generic: and
+              - generic: interactivity
+      - generic:
+        - generic:
+          - generic:
+            - generic: Digital Branding#01
+            - generic: Visual Languages#02
+            - generic: Interactive websites#03
+            - generic: Disruptive Comm.#04
+        - generic:
+          - heading "® Silencio is a design studio focused on DIGITAL unique, innovative and memorable VISUAL LANGUAGES FOR DARING brands OUTSIDE THE fire recyble NORM" [level=3]:
+            - generic:
+              - generic: ®
+              - generic: Silencio
+              - generic: is
+              - generic: a
+              - generic: design
+              - generic: studio
+              - generic: focused
+            - generic:
+              - generic: "on"
+              - generic: DIGITAL
+              - generic: unique, innovative and memorable
+              - generic: VISUAL
+              - generic: LANGUAGES
+              - text: FOR
+            - generic:
+              - generic: DARING
+              - generic: brands
+              - generic: OUTSIDE
+              - generic: THE
+              - img "fire"
+              - img "recyble"
+              - generic: NORM
+        - generic:
+          - paragraph:
+            - generic:
+              - generic:
+                - generic: We
+                - generic: are
+                - generic: a
+                - generic: design
+                - generic: studio
+                - generic: specialised
+                - generic: in
+                - generic: interactive
+            - generic:
+              - generic:
+                - generic: visual
+                - generic: languages
+                - generic: for
+                - generic: organisations
+                - generic: that
+                - generic: want
+                - generic: to
+            - generic:
+              - generic:
+                - generic: push
+                - generic: the
+                - generic: boundaries.
+                - generic: We
+                - generic: build
+                - generic: flexible
+                - generic: and
+                - generic: agile
+            - generic:
+              - generic:
+                - generic: brands
+                - generic: capable
+                - generic: of
+                - generic: adapting
+                - generic: to
+                - generic: the
+                - generic: contemporary
+            - generic:
+              - generic:
+                - generic: context,
+                - generic: in
+                - generic: which
+                - generic: the
+                - generic: speed
+                - generic: of
+                - generic: consumption
+                - generic: requires
+            - generic:
+              - generic:
+                - generic: high-impact
+                - generic: content
+                - generic: to
+                - generic: be
+                - generic: relevant.
+          - paragraph:
+            - generic:
+              - generic:
+                - generic: We
+                - generic: build
+                - generic: digital
+                - generic: products
+                - generic: where
+                - generic: interaction
+                - generic: with
+            - generic:
+              - generic:
+                - generic: the
+                - generic: user
+                - generic: and
+                - generic: movement
+                - generic: are
+                - generic: of
+                - generic: great
+                - generic: importance,
+            - generic:
+              - generic:
+                - generic: which
+                - generic: allows
+                - generic: us
+                - generic: to
+                - generic: generate
+                - generic: unique
+                - generic: emotions
+                - generic: and
+            - generic: sensations.
+          - generic:
+            - img "digital product"
+            - text: Please readcarefully
+      - generic:
+        - generic:
+          - generic: "#01"
+          - text: digital branding
+        - heading "B o l d t h i n k i n g a s a b a s i s" [level=2]:
+          - generic:
+            - generic: B
+            - generic: o
+            - generic: l
+            - generic: d
+          - generic:
+            - generic: t
+            - generic: h
+            - generic: i
+            - generic: "n"
+            - generic: k
+            - generic: i
+            - generic: "n"
+            - generic: g
+            - generic: a
+            - generic: s
+          - generic:
+            - generic: a
+            - generic: b
+            - generic: a
+            - generic: s
+            - generic: i
+            - generic: s
+        - heading "digital product Refresh your business identity symbols" [level=3]:
+          - img "digital product"
+          - generic:
+            - generic:
+              - generic: Refresh
+              - generic: your
+              - generic: business
+              - generic: identity
+          - img "symbols"
+        - generic:
+          - generic:
+            - paragraph:
+              - generic:
+                - generic:
+                  - generic: We
+                  - generic: love
+                  - generic: thinking.
+                  - generic: Everything
+                  - generic: starts
+                  - generic: with
+                  - generic: an
+                  - generic: idea
+                  - generic: around
+              - generic:
+                - generic:
+                  - generic: which
+                  - generic: we
+                  - generic: construct
+                  - generic: the
+                  - generic: entire
+                  - generic: brand
+                  - generic: communication.
+                  - generic: An
+              - generic:
+                - generic:
+                  - generic: ingenious
+                  - generic: concept
+                  - generic: that
+                  - generic: provides
+                  - generic: a
+                  - generic: differential
+                  - generic: value
+                  - generic: and
+              - generic:
+                - generic:
+                  - generic: is
+                  - generic: suitable
+                  - generic: to
+                  - generic: achieve
+                  - generic: your
+                  - generic: goals.
+            - paragraph:
+              - generic:
+                - generic:
+                  - generic: We
+                  - generic: never
+                  - generic: settle
+                  - generic: for
+                  - generic: a
+                  - generic: brief
+                  - generic: if
+                  - generic: we
+                  - generic: detect
+                  - generic: other
+              - generic:
+                - generic:
+                  - generic: opportunities.
+                  - generic: We
+                  - generic: attempt
+                  - generic: to
+                  - generic: go
+                  - generic: further
+                  - generic: and
+                  - generic: propose
+              - generic:
+                - generic:
+                  - generic: different
+                  - generic: solutions
+                  - generic: that
+                  - generic: allow
+                  - generic: our
+                  - generic: clients
+                  - generic: to
+                  - generic: position
+              - generic:
+                - generic:
+                  - generic: themselves
+                  - generic: in
+                  - generic: a
+                  - generic: disruptive
+                  - generic: way.
+          - generic:
+            - paragraph:
+              - generic:
+                - generic:
+                  - generic: We
+                  - generic: believe
+                  - generic: that
+                  - generic: designing
+                  - generic: brands
+                  - generic: that
+                  - generic: remain
+              - generic:
+                - generic:
+                  - generic: graphically
+                  - generic: unchanged
+                  - generic: for
+                  - generic: "30"
+                  - generic: years
+                  - generic: "no"
+                  - generic: longer
+                  - generic: makes
+              - generic:
+                - generic:
+                  - generic: sense;
+                  - generic: we
+                  - generic: work
+                  - generic: based
+                  - generic: "on"
+                  - generic: concepts
+                  - generic: that
+                  - generic: go
+                  - generic: beyond
+                  - generic: time
+              - generic:
+                - generic:
+                  - generic: and
+                  - generic: provide
+                  - generic: the
+                  - generic: basis
+                  - generic: of
+                  - generic: aesthetics.
+            - paragraph:
+              - generic:
+                - generic:
+                  - generic: Digital,
+                  - generic: coherent
+                  - generic: and
+                  - generic: identifiable
+                  - generic: universes,
+                  - generic: based
+                  - generic: "on"
+                  - generic: the
+              - generic:
+                - generic:
+                  - generic: needs
+                  - generic: of
+                  - generic: each
+                  - generic: client,
+                  - generic: with
+                  - generic: resourcefulness
+                  - generic: as
+                  - generic: a
+                  - generic: tool
+              - generic:
+                - generic:
+                  - generic: throughout
+                  - generic: the
+                  - generic: entire
+                  - generic: process.
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - text: "#01"
+                  - generic: "#02"
+              - generic: Refresh your business Identity
+              - generic:
+                - generic: Bold thinking as a basis
+                - generic:
+                  - img "barcode"
+                - generic:
+                  - table:
+                    - rowgroup:
+                      - row "For 330ml":
+                        - columnheader "For"
+                        - columnheader "330ml"
+                      - row "Incoformism 85%":
+                        - cell "Incoformism"
+                        - cell "85%"
+                      - row "Innovation 91%":
+                        - cell "Innovation"
+                        - cell "91%"
+                      - row "Customization 83%":
+                        - cell "Customization"
+                        - cell "83%"
+                      - row "Thinking 92%":
+                        - cell "Thinking"
+                        - cell "92%"
+                      - row "Differentiation 71%":
+                        - cell "Differentiation"
+                        - cell "71%"
+                      - row "Accurate 87%":
+                        - cell "Accurate"
+                        - cell "87%"
+                      - row "Screen Oriented 96%":
+                        - cell "Screen Oriented"
+                        - cell "96%"
+                      - row "Boring projects 0%":
+                        - cell "Boring projects"
+                        - cell "0%"
+              - generic:
+                - generic: Purchased
+                - generic: "Ingredients: Concept, naming, storytelling, verbal identity, positioning, brand purpose"
+                - generic: "* Concepts don't have an expiration date."
+                - generic: DIGITAL PRODUCTS FOR CONTEMPORARY BRANDS
+      - generic:
+        - heading "A e s t h e t i c s f o r a n e v e r - c h a n g i n g c o n t e x t" [level=2]:
+          - generic:
+            - generic: A
+            - generic: e
+            - generic: s
+            - generic: t
+            - generic: h
+            - generic: e
+            - generic: t
+            - generic: i
+            - generic: c
+            - generic: s
+          - generic:
+            - generic: f
+            - generic: o
+            - generic: r
+            - generic: a
+            - generic: "n"
+          - generic:
+            - generic: e
+            - generic: v
+            - generic: e
+            - generic: r
+            - generic: "-"
+            - generic: c
+            - generic: h
+            - generic: a
+            - generic: "n"
+            - generic: g
+            - generic: i
+            - generic: "n"
+            - generic: g
+          - generic:
+            - generic: c
+            - generic: o
+            - generic: "n"
+            - generic: t
+            - generic: e
+            - generic: x
+            - generic: t
+        - paragraph: Visual Languages
+        - img "symbol product"
+        - heading "Extra hot & spicy!" [level=3]:
+          - generic:
+            - generic: Extra
+            - generic: hot
+          - generic:
+            - generic: "&"
+            - generic: spicy!
+        - generic:
+          - paragraph:
+            - generic:
+              - generic:
+                - generic: New
+                - generic: visual
+                - generic: languages
+                - generic: adapt
+                - generic: to
+                - generic: screens,
+            - generic:
+              - generic:
+                - generic: especially
+                - generic: mobile
+                - generic: phones.
+                - generic: For
+                - generic: a
+                - generic: long
+                - generic: time
+                - generic: now,
+            - generic:
+              - generic:
+                - generic: a
+                - generic: brand
+                - generic: is
+                - generic: "no"
+                - generic: longer
+                - generic: just
+                - generic: a
+                - generic: logo.
+                - generic: In
+                - generic: fact,
+                - generic: the
+            - generic:
+              - generic:
+                - generic: logo
+                - generic: has
+                - generic: become
+                - generic: part
+                - generic: of
+                - generic: the
+                - generic: background
+                - generic: and
+            - generic:
+              - generic:
+                - generic: is
+                - generic: "no"
+                - generic: longer
+                - generic: the
+                - generic: key
+                - generic: of
+                - generic: identity.
+                - generic: It
+                - generic: is
+                - generic: essential
+            - generic:
+              - generic:
+                - generic: to
+                - generic: have
+                - generic: a
+                - generic: defined
+                - generic: and
+                - generic: recognisable
+            - generic:
+              - generic:
+                - generic: personality,
+                - generic: which
+                - generic: allows
+                - generic: one
+                - generic: to
+                - generic: create
+                - generic: a
+            - generic:
+              - generic:
+                - generic: unique
+                - generic: universe.
+          - paragraph:
+            - generic:
+              - generic:
+                - generic: We
+                - generic: generate
+                - generic: visual
+                - generic: systems
+                - generic: that
+                - generic: transmit
+            - generic:
+              - generic:
+                - generic: brand
+                - generic: values
+                - generic: in
+                - generic: a
+                - generic: logical
+                - generic: and
+                - generic: direct
+                - generic: way.
+                - generic: Each
+            - generic:
+              - generic:
+                - generic: organisation
+                - generic: has
+                - generic: its
+                - generic: own
+                - generic: context
+                - generic: and
+                - generic: its
+                - generic: own
+            - generic:
+              - generic:
+                - generic: goals,
+                - generic: so
+                - generic: we
+                - generic: understand
+                - generic: that
+                - generic: the
+                - generic: aesthetic
+            - generic:
+              - generic:
+                - generic: solution
+                - generic: for
+                - generic: each
+                - generic: company
+                - generic: should
+                - generic: be
+            - generic: different.
+          - paragraph:
+            - generic:
+              - generic:
+                - generic: Design
+                - generic: is
+                - generic: our
+                - generic: tool
+                - generic: to
+                - generic: synthesise
+                - generic: and
+                - generic: transmit
+            - generic:
+              - generic:
+                - generic: an
+                - generic: organisation's
+                - generic: identity.
+                - generic: We
+                - generic: strongly
+            - generic:
+              - generic:
+                - generic: believe
+                - generic: in
+                - generic: the
+                - generic: transformative
+                - generic: capacity
+                - generic: of
+            - generic:
+              - generic:
+                - generic: design.
+                - generic: For
+                - generic: us,
+                - generic: typography
+                - generic: is
+                - generic: one
+                - generic: of
+                - generic: the
+                - generic: major
+            - generic:
+              - generic:
+                - generic: elements
+                - generic: for
+                - generic: brand
+                - generic: creation,
+                - generic: since
+                - generic: it
+                - generic: visually
+            - generic:
+              - generic:
+                - generic: crystallises
+                - generic: its
+                - generic: entire
+                - generic: identity.
+        - heading "We experiment with unusual ways of visual expression mixing different disciplines to generate living brands that interact with the user Keep in a cool and dry place Screen oriented" [level=3]:
+          - text: We experiment with unusual ways of visual expression mixing different disciplines to generate living brands that interact with the user
+          - generic: Keep in a cool and dry place
+          - generic: Screen oriented
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - text: "#02"
+                  - generic: "#03"
+              - generic: Extra hot & spicy
+              - generic:
+                - generic: Aesthetics for an ever-changing context
+                - generic:
+                  - img "barcode"
+                - generic:
+                  - table:
+                    - rowgroup:
+                      - row "For 160 g":
+                        - columnheader "For"
+                        - columnheader "160 g"
+                      - row "Incoformism 85%":
+                        - cell "Incoformism"
+                        - cell "85%"
+                      - row "Innovation 91%":
+                        - cell "Innovation"
+                        - cell "91%"
+                      - row "Customization 83%":
+                        - cell "Customization"
+                        - cell "83%"
+                      - row "Thinking 92%":
+                        - cell "Thinking"
+                        - cell "92%"
+                      - row "Differentiation 71%":
+                        - cell "Differentiation"
+                        - cell "71%"
+                      - row "Accurate 87%":
+                        - cell "Accurate"
+                        - cell "87%"
+                      - row "Screen Oriented 96%":
+                        - cell "Screen Oriented"
+                        - cell "96%"
+                      - row "Boring projects 0%":
+                        - cell "Boring projects"
+                        - cell "0%"
+              - generic:
+                - generic: Purchased
+                - generic: "Ingredients: Typography, Motion graphics, interactive, visual systems, aesthetics."
+                - generic: "* Preferably consume throughout the whole project."
+                - generic: DIGITAL PRODUCTS FOR CONTEMPORARY BRANDS
+      - generic:
+        - paragraph: Interactive websites
+        - heading "Motion is a must Motion is a must Motion is a must" [level=2]:
+          - generic: Motion is a mustMotion is a mustMotion is a must
+        - paragraph: "#03"
+        - paragraph: "#03"
+        - generic:
+          - heading "Really Cool Projects" [level=3]:
+            - generic:
+              - generic: Really
+              - generic: Cool
+              - generic: Projects
+          - generic:
+            - paragraph:
+              - generic:
+                - generic:
+                  - generic: Digital
+                  - generic: presence
+                  - generic: has
+                  - generic: become
+                  - generic: absolutely
+                  - generic: mandatory
+                  - generic: for
+              - generic:
+                - generic:
+                  - generic: all
+                  - generic: organisations.
+                  - generic: But
+                  - generic: to
+                  - generic: stand
+                  - generic: out,
+                  - generic: the
+                  - generic: concept
+                  - generic: of
+                  - generic: the
+              - generic:
+                - generic:
+                  - generic: traditional
+                  - generic: website
+                  - generic: is
+                  - generic: "no"
+                  - generic: longer
+                  - generic: enough.
+                  - generic: We
+                  - generic: need
+                  - generic: to
+                  - generic: go
+              - generic:
+                - generic:
+                  - generic: further
+                  - generic: and
+                  - generic: create
+                  - generic: immersive
+                  - generic: and
+                  - generic: special
+                  - generic: experiences.
+              - generic:
+                - generic:
+                  - generic: This
+                  - generic: is
+                  - generic: essential
+                  - generic: for
+                  - generic: brands
+                  - generic: that
+                  - generic: intend
+                  - generic: to
+                  - generic: continue
+                  - generic: being
+              - generic:
+                - generic:
+                  - generic: benchmarks
+                  - generic: in
+                  - generic: this
+                  - generic: contemporary
+                  - generic: context.
+            - paragraph:
+              - generic:
+                - generic:
+                  - generic: Nowadays,
+                  - generic: the
+                  - generic: website
+                  - generic: is
+                  - generic: an
+                  - generic: important
+                  - generic: part
+                  - generic: of
+                  - generic: the
+                  - generic: brand.
+              - generic:
+                - generic:
+                  - generic: Precisely
+                  - generic: this,
+                  - generic: together
+                  - generic: with
+                  - generic: social
+                  - generic: networks,
+                  - generic: make
+                  - generic: the
+              - generic:
+                - generic:
+                  - generic: possibilities
+                  - generic: of
+                  - generic: expression
+                  - generic: and
+                  - generic: interaction
+                  - generic: with
+                  - generic: the
+                  - generic: user
+              - generic:
+                - generic:
+                  - generic: greater.
+                  - generic: That
+                  - generic: is
+                  - generic: why
+                  - generic: it
+                  - generic: is
+                  - generic: difficult
+                  - generic: for
+                  - generic: us
+                  - generic: to
+                  - generic: separate
+                  - generic: a
+              - generic:
+                - generic:
+                  - generic: website
+                  - generic: from
+                  - generic: its
+                  - generic: brand.
+                  - generic: We
+                  - generic: believe
+                  - generic: that
+                  - generic: it
+                  - generic: is
+                  - generic: necessary
+                  - generic: to
+              - generic:
+                - generic:
+                  - generic: conceive
+                  - generic: them
+                  - generic: as
+                  - generic: a
+                  - generic: whole
+                  - generic: and
+                  - generic: keep
+                  - generic: in
+                  - generic: mind
+                  - generic: their
+              - generic:
+                - generic:
+                  - generic: behaviour
+                  - generic: from
+                  - generic: the
+                  - generic: onset
+                  - generic: of
+                  - generic: development.
+        - heading "We design interactive sites that allow the user to enjoy a unique and memorable experience." [level=3]:
+          - generic:
+            - generic: We
+            - generic: design
+            - generic: interactive
+            - generic: sites
+            - generic: that
+          - generic:
+            - generic: allow
+            - generic: the
+            - generic: user
+            - generic: to
+            - generic: enjoy
+            - generic: a
+            - generic: unique
+          - generic:
+            - generic: and
+            - generic: memorable
+            - generic: experience.
+        - img "termo"
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - text: "#03"
+                  - generic: "#04"
+              - generic: Really cool projects
+              - generic:
+                - generic: Motion is a must
+                - generic:
+                  - img "barcode"
+                - generic:
+                  - table:
+                    - rowgroup:
+                      - row "For 200 ml":
+                        - columnheader "For"
+                        - columnheader "200 ml"
+                      - row "Incoformism 85%":
+                        - cell "Incoformism"
+                        - cell "85%"
+                      - row "Innovation 91%":
+                        - cell "Innovation"
+                        - cell "91%"
+                      - row "Customization 83%":
+                        - cell "Customization"
+                        - cell "83%"
+                      - row "Thinking 92%":
+                        - cell "Thinking"
+                        - cell "92%"
+                      - row "Differentiation 71%":
+                        - cell "Differentiation"
+                        - cell "71%"
+                      - row "Accurate 87%":
+                        - cell "Accurate"
+                        - cell "87%"
+                      - row "Screen Oriented 96%":
+                        - cell "Screen Oriented"
+                        - cell "96%"
+                      - row "Boring projects 0%":
+                        - cell "Boring projects"
+                        - cell "0%"
+              - generic:
+                - generic: Purchased
+                - generic: "Ingredients: Creative coding, UX/UI, custom frontend, landing pages, ecommerce, motion & 3d experiences."
+                - generic: "* It contains the Recommended Daily Quantity of differentiation."
+                - generic: DIGITAL PRODUCTS FOR CONTEMPORARY BRANDS
+      - generic:
+        - img "no boring"
+        - paragraph: Disruptive comm.
+        - heading "S t o r i e s w e B e l i e v e i n" [level=2]:
+          - generic:
+            - generic:
+              - generic: S
+              - generic: t
+              - generic: o
+              - generic: r
+              - generic: i
+              - generic: e
+              - generic: s
+              - generic: w
+              - generic: e
+          - generic:
+            - generic:
+              - generic: B
+              - generic: e
+              - generic: l
+              - generic: i
+              - generic: e
+              - generic: v
+              - generic: e
+              - generic: i
+              - generic: "n"
+        - heading "Original satisfaction" [level=3]: Originalsatisfaction
+        - generic:
+          - paragraph:
+            - generic:
+              - generic:
+                - generic: Nowadays,
+                - generic: brand
+                - generic: communication
+                - generic: involves
+                - generic: not
+                - generic: only
+                - generic: transmitting
+            - generic:
+              - generic:
+                - generic: information,
+                - generic: but
+                - generic: also
+                - generic: getting
+                - generic: involved
+                - generic: in
+                - generic: conversations
+                - generic: and
+                - generic: being
+            - generic:
+              - generic:
+                - generic: open
+                - generic: to
+                - generic: receiving
+                - generic: comments
+                - generic: and
+                - generic: feedback
+                - generic: from
+                - generic: their
+                - generic: audience
+                - generic: in
+            - generic:
+              - generic:
+                - generic: order
+                - generic: to
+                - generic: adapt
+                - generic: and
+                - generic: evolve.
+          - paragraph:
+            - generic:
+              - generic:
+                - generic: Sometimes,
+                - generic: it
+                - generic: is
+                - generic: necessary
+                - generic: to
+                - generic: take
+                - generic: certain
+                - generic: risks
+                - generic: to
+                - generic: be
+                - generic: really
+            - generic:
+              - generic:
+                - generic: consistent
+                - generic: with
+                - generic: our
+                - generic: way
+                - generic: of
+                - generic: seeing
+                - generic: reality.
+                - generic: We
+                - generic: don't
+                - generic: like
+                - generic: boring
+            - generic:
+              - generic:
+                - generic: projects,
+                - generic: we
+                - generic: want
+                - generic: to
+                - generic: amaze
+                - generic: people
+                - generic: and
+                - generic: make
+                - generic: them
+                - generic: smile.
+          - paragraph:
+            - generic:
+              - generic:
+                - generic: Brands
+                - generic: that
+                - generic: dare
+                - generic: to
+                - generic: be
+                - generic: creative,
+                - generic: get
+                - generic: out
+                - generic: of
+                - generic: the
+                - generic: mainstream
+                - generic: and
+            - generic:
+              - generic:
+                - generic: challenge
+                - generic: the
+                - generic: established
+                - generic: norms
+                - generic: are
+                - generic: the
+                - generic: ones
+                - generic: that
+                - generic: stand
+                - generic: out
+                - generic: and
+            - generic:
+              - generic:
+                - generic: attract
+                - generic: attention.
+                - generic: Creativity
+                - generic: and
+                - generic: originality
+                - generic: are
+                - generic: the
+                - generic: keys
+                - generic: to
+                - generic: being
+            - generic:
+              - generic:
+                - generic: in
+                - generic: the
+                - generic: spotlight
+                - generic: in
+                - generic: any
+                - generic: field.
+          - paragraph:
+            - generic:
+              - generic:
+                - generic: Being
+                - generic: too
+                - generic: solemn
+                - generic: and
+                - generic: serious
+                - generic: "no"
+                - generic: longer
+                - generic: makes
+                - generic: a
+                - generic: brand
+            - generic:
+              - generic:
+                - generic: aspirational
+                - generic: or
+                - generic: exclusive.
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - generic: "#04"
+              - generic: Original Satisfaction
+              - generic:
+                - generic: Stories we belive in
+                - generic:
+                  - img "barcode"
+                - generic:
+                  - table:
+                    - rowgroup:
+                      - row "For 70g":
+                        - columnheader "For"
+                        - columnheader "70g"
+                      - row "Incoformism 85%":
+                        - cell "Incoformism"
+                        - cell "85%"
+                      - row "Innovation 91%":
+                        - cell "Innovation"
+                        - cell "91%"
+                      - row "Customization 83%":
+                        - cell "Customization"
+                        - cell "83%"
+                      - row "Thinking 92%":
+                        - cell "Thinking"
+                        - cell "92%"
+                      - row "Differentiation 71%":
+                        - cell "Differentiation"
+                        - cell "71%"
+                      - row "Accurate 87%":
+                        - cell "Accurate"
+                        - cell "87%"
+                      - row "Screen Oriented 96%":
+                        - cell "Screen Oriented"
+                        - cell "96%"
+                      - row "Boring projects 0%":
+                        - cell "Boring projects"
+                        - cell "0%"
+              - generic:
+                - generic: Purchased
+                - generic: "Ingredients: Concept, storytelling, social campaigns, branded content."
+                - generic: "* It might contain very high doses of originality."
+                - generic: DIGITAL PRODUCTS FOR CONTEMPORARY BRANDS
+      - generic:
+        - paragraph: Brave Clients
+        - paragraph: Be unique
+        - paragraph: boring
+        - heading "D a r i n g b r a n d s w i l l i n g t o f i n d t h e i r o w n p a t h" [level=2]:
+          - generic:
+            - generic: D
+            - generic: a
+            - generic: r
+            - generic: i
+            - generic: "n"
+            - generic: g
+            - generic: b
+            - generic: r
+            - generic: a
+            - generic: "n"
+            - generic: d
+            - generic: s
+          - generic:
+            - generic: w
+            - generic: i
+            - generic: l
+            - generic: l
+            - generic: i
+            - generic: "n"
+            - generic: g
+          - generic:
+            - generic: t
+            - generic: o
+            - generic: f
+            - generic: i
+            - generic: "n"
+            - generic: d
+          - generic:
+            - generic: t
+            - generic: h
+            - generic: e
+            - generic: i
+            - generic: r
+            - generic: o
+            - generic: w
+            - generic: "n"
+            - generic: p
+            - generic: a
+            - generic: t
+            - generic: h
+        - generic:
+          - paragraph:
+            - generic:
+              - generic:
+                - generic: We
+                - generic: carry
+                - generic: out
+                - generic: projects
+                - generic: for
+                - generic: different
+                - generic: sectors
+                - generic: with
+                - generic: very
+            - generic:
+              - generic:
+                - generic: diverse
+                - generic: clients,
+                - generic: whose
+                - generic: common
+                - generic: feature
+                - generic: is
+                - generic: their
+                - generic: willingness
+            - generic:
+              - generic:
+                - generic: to
+                - generic: be
+                - generic: different
+                - generic: from
+                - generic: their
+                - generic: competitors
+                - generic: and
+                - generic: innovate
+                - generic: in
+            - generic:
+              - generic:
+                - generic: their
+                - generic: way
+                - generic: of
+                - generic: communicating
+                - generic: through
+                - generic: originality
+                - generic: and
+            - generic: design.
+          - paragraph:
+            - generic:
+              - generic:
+                - generic: We
+                - generic: work
+                - generic: with
+                - generic: brands
+                - generic: that
+                - generic: aim
+                - generic: to
+                - generic: distinguish
+                - generic: themselves
+            - generic:
+              - generic:
+                - generic: from
+                - generic: other
+                - generic: companies
+                - generic: around
+                - generic: them.
+                - generic: Brave
+                - generic: clients
+                - generic: who
+            - generic:
+              - generic:
+                - generic: share
+                - generic: our
+                - generic: ambition
+                - generic: to
+                - generic: be
+                - generic: unique.
+                - generic: First
+                - generic: of
+                - generic: all,
+                - generic: we
+                - generic: want
+                - generic: to
+                - generic: be
+            - generic:
+              - generic:
+                - generic: honest
+                - generic: and
+                - generic: design
+                - generic: brands
+                - generic: that
+                - generic: we
+                - generic: believe
+                - generic: in.
+        - link "Selected projects! Selected projects! Selected projects!":
+          - /url: https://portfolio.silencio.es/
+          - generic: Selected projects!Selected projects!Selected projects!
+      - generic:
+        - generic:
+          - heading "Thanks for your visit!" [level=2]
+      - generic:
+        - generic:
+          - text: This website is 24H open
+          - generic:
+            - list:
+              - listitem:
+                - link "Instagram":
+                  - /url: https://www.instagram.com/silencio.es
+              - listitem:
+                - link "Awwwards":
+                  - /url: https://www.awwwards.com/silencio/
+        - button "Let's talk!":
+          - link "Let's talk!":
+            - /url: mailto:porfavor@silencio.es
+        - generic: BackTo TOP
