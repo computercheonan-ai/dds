@@ -1,0 +1,350 @@
+- generic [active] [ref=f2e1]:
+  - generic:
+    - generic:
+      - link "주요 콘텐츠로 이동" [ref=f2e2] [cursor=pointer]
+      - link "접근성 도움말" [ref=f2e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=ko
+  - generic [ref=f2e8]:
+    - search [ref=f2e9]:
+      - generic [ref=f2e12]:
+        - link [ref=f2e13] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=ko&ictx=0&sa=X&ved=2ahUKEwj3i4_GhK-YAxWgJEQIHS3DCZYQpYkNegQIBhAG
+          - img "Google 홈으로 이동" [ref=f2e14]
+        - generic [ref=f2e20]:
+          - status [ref=f2e21]
+          - alert [ref=f2e22]
+        - generic [ref=f2e23]:
+          - combobox "검색" [ref=f2e25]: 네이버 네이버
+          - generic [ref=f2e26]:
+            - button "지우기" [ref=f2e30] [cursor=pointer]
+            - generic [ref=f2e35]:
+              - button "입력 도구" [ref=f2e38] [cursor=pointer]
+              - button "음성 검색" [ref=f2e44] [cursor=pointer]
+              - button "이미지로 검색" [ref=f2e49] [cursor=pointer]
+    - generic [ref=f2e52]:
+      - button "설정" [ref=f2e54] [cursor=pointer]
+      - button "공유" [ref=f2e59] [cursor=pointer]
+      - generic [ref=f2e65]:
+        - button "Google 앱" [ref=f2e67] [cursor=pointer]
+        - link "로그인" [ref=f2e72] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=ko&passive=true&continue=https://www.google.com/search%3Fq%3D%25EB%2584%25A4%25EC%259D%25B4%25EB%25B2%2584%26sei%3DoBMNa7z-HfeZkPIPgKaFoQc&ec=futura_srp_og_si_72236_p
+  - generic [ref=f2e74]:
+    - navigation [ref=f2e80]:
+      - generic [ref=f2e86]:
+        - list [ref=f2e87]:
+          - listitem [ref=f2e88]:
+            - link "AI 모드" [ref=f2e91] [cursor=pointer]:
+              - /url: /search?q=%EB%84%A4%EC%9D%B4%EB%B2%84&sca_esv=c57b39cb8df4d41d&sxsrf=AKL5yDjlJrDePneeOKyCzvENLVWbmECsWg:1796019105042&udm=50&fbs=ACAhTvx3ZLlbdllkCGV4rg7y_2q3oGZCiUBEpFhlxhQvT0D7mBN16Jgw49WxKeJ3rQT39KK6anteqOOVF026u446Gv33lmbonH8c8FPS81ubJUu37tnjVDaz8luX2MdJlddIZu3TVGQCxtc0obaB0AsV9Ed6Al4FEVFRCmbtYrQ39vgm5N2PNhWOii0eEmXRTxYvJ1D5HXuZR1JfUqX-NMKAiJQGmKO6ULO5d6qrD80577ZKkoq29wM&vsint=&aep=1&ntc=1&cs=0&sa=X&ved=2ahUKEwj3i4_GhK-YAxWgJEQIHS3DCZYQ2J8OegQIDxAD
+          - listitem [ref=f2e95]:
+            - link "전체" [disabled] [ref=f2e96]
+          - listitem [ref=f2e99]:
+            - link "이미지" [ref=f2e100] [cursor=pointer]:
+              - /url: /search?sca_esv=c57b39cb8df4d41d&sxsrf=AKL5yDjlJrDePneeOKyCzvENLVWbmECsWg:1796019105042&udm=2&fbs=ACAhTvx3ZLlbdllkCGV4rg7y_2q3oGZCiUBEpFhlxhQvT0D7mBN16Jgw49WxKeJ3rQT39KK6anteqOOVF026u446Gv33lmbonH8c8FPS81ubJUu37tnjVDaz8luX2MdJlddIZu3TVGQCxtc0obaB0AsV9Ed6Al4FEVFRCmbtYrQ39vgm5N2PNhWOii0eEmXRTxYvJ1D5HXuZR1JfUqX-NMKAiJQGmKO6ULO5d6qrD80577ZKkoq29wM&q=%EB%84%A4%EC%9D%B4%EB%B2%84&sa=X&ved=2ahUKEwj3i4_GhK-YAxWgJEQIHS3DCZYQtKgLegQIFhAB
+          - listitem [ref=f2e103]:
+            - link "쇼핑" [ref=f2e104] [cursor=pointer]:
+              - /url: /search?sca_esv=c57b39cb8df4d41d&sxsrf=AKL5yDjlJrDePneeOKyCzvENLVWbmECsWg:1796019105042&udm=28&fbs=ACAhTvx3ZLlbdllkCGV4rg7y_2q3oGZCiUBEpFhlxhQvT0D7mBN16Jgw49WxKeJ3rQT39KK6anteqOOVF026u446Gv33lmbonH8c8FPS81ubJUu37tnjVDaz8luX2MdJlddIZu3TVGQCxtc0obaB0AsV9Ed6Al4FEVFRCmbtYrQ39vgm5N2PNhWOii0eEmXRTxYvJ1D5HXuZR1JfUqX-NMKAiJQGmKO6ULO5d6qrD80577ZKkoq29wM&q=%EB%84%A4%EC%9D%B4%EB%B2%84&ved=1t:220175&ictx=111
+          - listitem [ref=f2e107]:
+            - link "동영상" [ref=f2e108] [cursor=pointer]:
+              - /url: /search?sca_esv=c57b39cb8df4d41d&sxsrf=AKL5yDjlJrDePneeOKyCzvENLVWbmECsWg:1796019105042&udm=vids&fbs=ACAhTvx3ZLlbdllkCGV4rg7y_2q3oGZCiUBEpFhlxhQvT0D7mBN16Jgw49WxKeJ3rQT39KK6anteqOOVF026u446Gv33lmbonH8c8FPS81ubJUu37tnjVDaz8luX2MdJlddIZu3TVGQCxtc0obaB0AsV9Ed6Al4FEVFRCmbtYrQ39vgm5N2PNhWOii0eEmXRTxYvJ1D5HXuZR1JfUqX-NMKAiJQGmKO6ULO5d6qrD80577ZKkoq29wM&q=%EB%84%A4%EC%9D%B4%EB%B2%84&sa=X&ved=2ahUKEwj3i4_GhK-YAxWgJEQIHS3DCZYQtKgLegQIFxAB
+          - listitem [ref=f2e111]:
+            - link "뉴스" [ref=f2e112] [cursor=pointer]:
+              - /url: /search?sca_esv=c57b39cb8df4d41d&sxsrf=AKL5yDjlJrDePneeOKyCzvENLVWbmECsWg:1796019105042&q=%EB%84%A4%EC%9D%B4%EB%B2%84&tbm=nws&source=lnms&fbs=ACAhTvx3ZLlbdllkCGV4rg7y_2q3oGZCiUBEpFhlxhQvT0D7mBN16Jgw49WxKeJ3rQT39KK6anteqOOVF026u446Gv33lmbonH8c8FPS81ubJUu37tnjVDaz8luX2MdJlddIZu3TVGQCxtc0obaB0AsV9Ed6Al4FEVFRCmbtYrQ39vgm5N2PNhWOii0eEmXRTxYvJ1D5HXuZR1JfUqX-NMKAiJQGmKO6ULO5d6qrD80577ZKkoq29wM&sa=X&ved=2ahUKEwj3i4_GhK-YAxWgJEQIHS3DCZYQ0pQJegQIGBAB
+          - listitem [ref=f2e115]:
+            - link "짧은 동영상" [ref=f2e116] [cursor=pointer]:
+              - /url: /search?sca_esv=c57b39cb8df4d41d&sxsrf=AKL5yDjlJrDePneeOKyCzvENLVWbmECsWg:1796019105042&udm=short_vids&fbs=ACAhTvx3ZLlbdllkCGV4rg7y_2q3oGZCiUBEpFhlxhQvT0D7mBN16Jgw49WxKeJ3rQT39KK6anteqOOVF026u446Gv33lmbonH8c8FPS81ubJUu37tnjVDaz8luX2MdJlddIZu3TVGQCxtc0obaB0AsV9Ed6Al4FEVFRCmbtYrQ39vgm5N2PNhWOii0eEmXRTxYvJ1D5HXuZR1JfUqX-NMKAiJQGmKO6ULO5d6qrD80577ZKkoq29wM&q=%EB%84%A4%EC%9D%B4%EB%B2%84&sa=X&ved=2ahUKEwj3i4_GhK-YAxWgJEQIHS3DCZYQs6gLegQIGRAB
+          - listitem [ref=f2e119]:
+            - button [ref=f2e120] [cursor=pointer]:
+              - generic "필터 더보기" [ref=f2e121]: 더보기
+        - button "도구" [ref=f2e128] [cursor=pointer]
+    - heading "검색결과" [level=1] [ref=f2e135]
+    - main [ref=f2e141]:
+      - generic [ref=f2e142]:
+        - generic [ref=f2e146]:
+          - generic [ref=f2e149]:
+            - heading "사이트링크가 있는 웹 검색결과" [level=2] [ref=f2e150]
+            - generic [ref=f2e151]:
+              - generic [ref=f2e155]:
+                - generic [ref=f2e157]:
+                  - link "네이버 NAVER https://www.naver.com" [ref=f2e159] [cursor=pointer]:
+                    - /url: /goto?url=CAESUQHEIkXXRo17FRx3HDAhRQGovsIkh-wSoX-_lUD6MXCj5arHJ-i0sGyKRokpqSXfN9G1gfVMMfCxYtRuSD3iWISgiY_YN4-mpLyQ2ltAJve8mw&gsessionid=DXLG_Ywm61STBNxkBuH06kidXTAfEAP-FvRF7wSJ0jE60ieaImt4_A
+                    - heading "네이버" [level=3] [ref=f2e160]
+                    - generic [ref=f2e166]:
+                      - generic [ref=f2e167]: NAVER
+                      - generic [ref=f2e169]: https://www.naver.com
+                  - button "검색결과에 관한 정보" [ref=f2e175] [cursor=pointer]
+                - generic [ref=f2e182]:
+                  - emphasis [ref=f2e183]: 네이버
+                  - text: 모바일 메인에서 다양한 정보와 유용한 컨텐츠를 만나 보세요.
+              - group "방문 기록 기반 맞춤형 추천" [ref=f2e184]:
+                - rowgroup [ref=f2e185]:
+                  - row [ref=f2e186]:
+                    - cell [ref=f2e187]:
+                      - generic [ref=f2e193]:
+                        - heading [level=3] [ref=f2e194]:
+                          - link "네이버지도" [ref=f2e195] [cursor=pointer]:
+                            - /url: /goto?url=CAESUwHEIkXXrr6Jgk6RfHDA8lQY9NnnpJLhA2qRcNtKMnvHPTGAnILXANjqN4ZehYgqv-UUpoxnYaPNhFmsIWhMC4qe7tpewEvmmGep8c99Q0Zebn6Z&gsessionid=DXLG_Ywm61STBNxkBuH06kidXTAfEAP-FvRF7wSJ0jE60ieaImt4_A
+                        - generic [ref=f2e198]: ... 여정의 시작, 네이버 ... NAVER · 지도 홈 · 길찾기 · 버스 · 지하철 ...
+                  - row [ref=f2e199]:
+                    - cell [ref=f2e200]:
+                      - generic [ref=f2e206]:
+                        - heading [level=3] [ref=f2e207]:
+                          - link "네이버 로그인창" [ref=f2e208] [cursor=pointer]:
+                            - /url: /goto?url=CAESXwHEIkXXRpuu_Rx5oJVHoJl2kDnshJxzOyvYjo06S-81P-2TeDldbq0J6OEQJEUvk4pj1UkCbXHKbd_0kH3imvYWrCZnU2y85XmHcbRSA6dYjmrzQbeVA30h0aWJIhka&gsessionid=DXLG_Ywm61STBNxkBuH06kidXTAfEAP-FvRF7wSJ0jE60ieaImt4_A
+                        - generic [ref=f2e211]: 네이버 · QR 코드 로그인 · 일회용 번호 로그인. QR 코드 로그인. 아이 ...
+                  - row [ref=f2e212]:
+                    - cell [ref=f2e213]:
+                      - generic [ref=f2e219]:
+                        - heading [level=3] [ref=f2e220]:
+                          - link "스토어" [ref=f2e221] [cursor=pointer]:
+                            - /url: /goto?url=CAESVgHEIkXXeqmuxhsLVn66wosPhdkIzePAKuLT2mSZXsRtg_Cd6y0ejnH-hvFr6VXsuJQOeBeUPBdRtRN3ITNBET8qiZczv0sHaHDD7-S7Qp6OYfgDTKUT&gsessionid=DXLG_Ywm61STBNxkBuH06kidXTAfEAP-FvRF7wSJ0jE60ieaImt4_A
+                        - generic [ref=f2e224]: 깎고+받고+쌓는 셈이 다른 쇼핑 네이버플러스 스토어.
+                  - row [ref=f2e226]:
+                    - cell [ref=f2e227]:
+                      - link "naver.com 검색결과 더보기 »" [ref=f2e229] [cursor=pointer]:
+                        - /url: /search?q=%EB%84%A4%EC%9D%B4%EB%B2%84+site:naver.com&sca_esv=c57b39cb8df4d41d&sxsrf=AKL5yDjlJrDePneeOKyCzvENLVWbmECsWg:1796019105042&sa=X&ved=2ahUKEwj3i4_GhK-YAxWgJEQIHS3DCZYQrAN6BAgnEAE
+          - generic [ref=f2e232]:
+            - heading "웹 검색결과" [level=2] [ref=f2e233]
+            - generic [ref=f2e234]:
+              - generic [ref=f2e237]:
+                - link "네이버 NAVERCorp. https://www.navercorp.com" [ref=f2e239] [cursor=pointer]:
+                  - /url: /goto?url=CAESVQHEIkXXpExZNCTkqM8VI_T-RtmfJxSuYEC5uaqlX6wmeUacHVc4u7cPpZ8h4n5ERvicSKlKyDGwgxjbQHBxV35NWTTkCfhebmOXAEEzGK7SGmAgEBE&gsessionid=DXLG_Ywm61STBNxkBuH06kidXTAfEAP-FvRF7wSJ0jE60ieaImt4_A
+                  - heading "네이버" [level=3] [ref=f2e240]
+                  - generic [ref=f2e246]:
+                    - generic [ref=f2e247]: NAVERCorp.
+                    - generic [ref=f2e249]: https://www.navercorp.com
+                - button "검색결과에 관한 정보" [ref=f2e255] [cursor=pointer]
+              - generic [ref=f2e262]:
+                - emphasis [ref=f2e263]: 네이버
+                - text: 주요 서비스 · 포털 · 도구 · 검색 · 광고 · 커머스 · 클라우드 · 핀테크 · 1784 · 콘텐츠 · 데이터센터 각 · 커뮤니티 · 전체 서비스 · 지도.
+                - emphasis [ref=f2e264]: NAVER
+                - text: 서비스.
+          - generic [ref=f2e268]:
+            - generic [ref=f2e271]:
+              - link "네이버 NAVER YouTube · 네이버 NAVER 팔로어 3.6만명 이상" [ref=f2e273] [cursor=pointer]:
+                - /url: /goto?url=CAESYQHEIkXXsGk6tS9wMSZ96J5I6ecUWzgTWhGcsZS5JpVenio1b9PuyMn-Iuvs27GrqJgGcj35-D9D6gDjTIVh1EbqxQejlE6kTbom1Benji1bYqSjhF7MaRBpp6yLqFaDsXo&gsessionid=DXLG_Ywm61STBNxkBuH06kidXTAfEAP-FvRF7wSJ0jE60ieaImt4_A
+                - heading "네이버 NAVER" [level=3] [ref=f2e274]
+                - generic [ref=f2e280]:
+                  - generic [ref=f2e281]: YouTube · 네이버 NAVER
+                  - generic [ref=f2e283]: 팔로어 3.6만명 이상
+              - button "검색결과에 관한 정보" [ref=f2e289] [cursor=pointer]
+            - generic [ref=f2e296]:
+              - emphasis [ref=f2e297]: 네이버 공식 유튜브 채널
+              - text: 입니다. ...more 네이버 공식 유튜브 채널입니다. ...more ...more. naver.comand 2 more links. Subscribe. Home. Videos. Shorts. Playlists.
+          - generic [ref=f2e301]:
+            - generic [ref=f2e304]:
+              - link "네이버 - 위키백과, 우리 모두의 백과사전 Wikipedia https://ko.wikipedia.org › wiki › 네이버" [ref=f2e306] [cursor=pointer]:
+                - /url: /goto?url=CAESdAHEIkXXv1l5r0P-vWJqW9ELipNCSZ_id7GtTVuXiwIjBTivwlxYLKsNCwflE4tWbWHVdbCQyA7uE1UotZ-j8TIB-eAFvC5hlmVLWlJjqXdhvB_qUPkXsGdnzrS9-lGHahS1_wwpHq0rJAHMSas9aGwlM4r-&gsessionid=DXLG_Ywm61STBNxkBuH06kidXTAfEAP-FvRF7wSJ0jE60ieaImt4_A
+                - heading "네이버 - 위키백과, 우리 모두의 백과사전" [level=3] [ref=f2e307]
+                - generic [ref=f2e313]:
+                  - generic [ref=f2e314]: Wikipedia
+                  - generic [ref=f2e316]: https://ko.wikipedia.org › wiki › 네이버
+              - button "검색결과에 관한 정보" [ref=f2e322] [cursor=pointer]
+            - generic [ref=f2e329]:
+              - text: "네이버(영어: NAVER )는"
+              - emphasis [ref=f2e330]: 1999년 6월 2일에 출시된 대한민국의 포털사이트
+              - text: 이다. 현재는 네이버(주)에서 운영하고 있다. NAVER 네이버. 사이트 종류, 포털 사이트.
+          - generic [ref=f2e339]:
+            - generic [ref=f2e356]:
+              - heading [level=2] [ref=f2e361]:
+                - strong [ref=f2e362]: AI 개요
+              - generic [ref=f2e365]:
+                - generic [ref=f2e366]:
+                  - generic [ref=f2e367]:
+                    - link "네이버" [ref=f2e370] [cursor=pointer]:
+                      - /url: /goto?url=CAESUQHEIkXX05fuAKLcL3AjGIdNtqlJAXexruaE-vMcup9z0MUVbRnSUBe8jwJLoPO98q8JNCgBjov5FgERUgRXz-a51xLl25tUwoQDkOGabN3m3A
+                    - text: 는 1999년 6월 2일 출범한
+                    - mark [ref=f2e371]:
+                      - generic [ref=f2e372]: "[강조 표시 시작]"
+                      - text: 대한민국 대표 인터넷 포털이자
+                      - link "NAVER Corp." [ref=f2e375] [cursor=pointer]:
+                        - /url: /goto?url=CAESVQHEIkXXd8XfzVYDUsQHn5T6pQs-IIRKV5cvlwmiWOEXc3a8pAxqjjpXdVYU-bvd2uukdUgmjMeDWgO9uCHKryhklMvlxyKlvH0bMU6uDqMJApOF594
+                      - text: 이 운영하는 종합 IT 플랫폼
+                      - generic [ref=f2e376]: "[강조 표시 끝]"
+                    - text: 입니다.
+                    - generic [ref=f2e380]:
+                      - link "NAVER" [ref=f2e381] [cursor=pointer]:
+                        - /url: /goto?url=CAESUQHEIkXX05fuAKLcL3AjGIdNtqlJAXexruaE-vMcup9z0MUVbRnSUBe8jwJLoPO98q8JNCgBjov5FgERUgRXz-a51xLl25tUwoQDkOGabN3m3A
+                      - button "NAVER(+2) - 관련 검색 결과" [ref=f2e382] [cursor=pointer]:
+                        - generic [ref=f2e384]:
+                          - generic [ref=f2e385]: NAVER
+                          - generic [ref=f2e386]: "+2"
+                  - heading "주요 서비스" [level=3] [ref=f2e387]
+                  - list [ref=f2e388]:
+                    - listitem [ref=f2e390]:
+                      - generic [ref=f2e391]:
+                        - strong [ref=f2e392]: 검색 및 AI
+                        - text: ": 웹 검색, AI 브리핑, 대화형 AI탭"
+                    - listitem [ref=f2e394]:
+                      - generic [ref=f2e395]:
+                        - strong [ref=f2e396]: 커뮤니티 및 콘텐츠
+                        - text: ": 블로그, 카페, 지식iN, 웹툰, 클립, 치지직"
+                    - listitem [ref=f2e398]:
+                      - generic [ref=f2e399]:
+                        - strong [ref=f2e400]: 커머스 및 핀테크
+                        - text: ": 스마트스토어, 네이버+ 스토어, 네이버페이"
+                    - listitem [ref=f2e402]:
+                      - generic [ref=f2e403]:
+                        - strong [ref=f2e404]: 생활 및 도구
+                        - text: ": 네이버지도, 예약, 메일, 웨일, 파파고"
+                      - generic [ref=f2e408]:
+                        - link "NAVERCorp." [ref=f2e409] [cursor=pointer]:
+                          - /url: /goto?url=CAESVQHEIkXXd8XfzVYDUsQHn5T6pQs-IIRKV5cvlwmiWOEXc3a8pAxqjjpXdVYU-bvd2uukdUgmjMeDWgO9uCHKryhklMvlxyKlvH0bMU6uDqMJApOF594
+                        - button "NAVERCorp.(+3) - 관련 검색 결과" [ref=f2e410] [cursor=pointer]:
+                          - generic [ref=f2e412]:
+                            - generic [ref=f2e413]: NAVERCorp.
+                            - generic [ref=f2e414]: "+3"
+                  - heading "기업 개요" [level=3] [ref=f2e416]
+                  - list [ref=f2e417]:
+                    - listitem [ref=f2e419]:
+                      - generic [ref=f2e420]:
+                        - strong [ref=f2e421]: 창립자 / 대표
+                        - text: ": 이해진(창립자) / 최수연(CEO)"
+                    - listitem [ref=f2e423]:
+                      - generic [ref=f2e424]:
+                        - strong [ref=f2e425]: 본사
+                        - text: ": 경기도 성남시 분당구"
+                    - listitem [ref=f2e427]:
+                      - generic [ref=f2e428]:
+                        - strong [ref=f2e429]: 주요 사업 영역
+                        - text: ": 서치 플랫폼, 커머스, 핀테크, 콘텐츠, 클라우드 및 로보틱스·AI 기술"
+                      - generic [ref=f2e434]:
+                        - link "Wikipedia" [ref=f2e435] [cursor=pointer]:
+                          - /url: /goto?url=CAESiQEBxCJF1zDikjQjIB8XRWY4wsJI7KrSt5m0tV-jZfNQ45iVFkMHVT8Xh6eF3Bx_9gbHH3V1hyq1vejSw8NrMhlYMTMtcsAHwEsgV_wtsRZ1HbGhV1K2Tr1oFCV2PK-SpdwwM3l42r3wwCWFVSRVIinX0_3cts1OrFbsBGS5T-PbN5Ke8gOrR-Sm9A
+                        - button "Wikipedia(+3) - 관련 검색 결과" [ref=f2e436] [cursor=pointer]:
+                          - generic [ref=f2e438]:
+                            - generic [ref=f2e439]: Wikipedia
+                            - generic [ref=f2e440]: "+3"
+                  - generic [ref=f2e443]:
+                    - generic [ref=f2e444]: 어떤 목적이나 분야가 궁금하신가요?
+                    - list [ref=f2e445]:
+                      - listitem [ref=f2e446]:
+                        - generic [ref=f2e447]:
+                          - strong [ref=f2e448]: 특정 서비스 이용법
+                          - text: (지도, 카페, 블로그, 쇼핑 등)
+                      - listitem [ref=f2e449]:
+                        - generic [ref=f2e450]:
+                          - strong [ref=f2e451]: 기업 정보 및 최근 동향
+                          - text: (AI·로봇 사업, 실적 등)
+                      - listitem [ref=f2e452]:
+                        - strong [ref=f2e454]: 계정·앱 관련 안내
+                    - generic [ref=f2e455]: 원하시는 주제를 알려주시면 자세히 안내해 드리겠습니다.
+                - generic [ref=f2e461]:
+                  - generic [ref=f2e464]:
+                    - text: AI 대답에는 오류가 있을 수 있습니다.
+                    - link "AI 모드에 대해 자세히 알아보기" [ref=f2e465] [cursor=pointer]:
+                      - /url: https://support.google.com/websearch?p=ai_overviews
+                      - text: 자세히 알아보기
+                  - generic [ref=f2e466]:
+                    - generic [ref=f2e467]:
+                      - status [ref=f2e468]
+                      - button "텍스트 복사" [ref=f2e470] [cursor=pointer]
+                    - button "공유" [ref=f2e480] [cursor=pointer]
+                    - generic [ref=f2e486]:
+                      - button "만족스러운 대답" [ref=f2e488] [cursor=pointer]
+                      - button "불만족스러운 대답" [ref=f2e493] [cursor=pointer]
+                    - button "이 대답에 대한 옵션 더보기" [ref=f2e500] [cursor=pointer]
+            - button "AI 개요 더보기" [ref=f2e509]:
+              - generic [ref=f2e510] [cursor=pointer]: 더보기
+          - generic [ref=f2e519]:
+            - heading "웹 검색결과" [level=2] [ref=f2e520]
+            - generic [ref=f2e521]:
+              - generic [ref=f2e524]:
+                - link "네이버 - NAVER - Google Play 앱 Google Play https://play.google.com › store › apps › details" [ref=f2e526] [cursor=pointer]:
+                  - /url: https://play.google.com/store/apps/details?id=com.nhn.android.search&hl=ko
+                  - heading "네이버 - NAVER - Google Play 앱" [level=3] [ref=f2e527]
+                  - generic [ref=f2e533]:
+                    - generic [ref=f2e534]: Google Play
+                    - generic [ref=f2e536]: https://play.google.com › store › apps › details
+                - button "검색결과에 관한 정보" [ref=f2e542] [cursor=pointer]
+              - generic [ref=f2e549]:
+                - emphasis [ref=f2e550]: 모바일에 최적화된 다양하고 풍부한 정보
+                - text: "! 매일 새로워지는 네이버앱을 만나보세요. 네이버앱은 콘텐츠 유형에 따라 5개의 공간을 제공합니다."
+          - generic [ref=f2e554]:
+            - generic [ref=f2e557]:
+              - link "‎네이버 - NAVER 앱 - App Store Apple https://apps.apple.com › app › 네이버-naver" [ref=f2e559] [cursor=pointer]:
+                - /url: /goto?url=CAEShgEBxCJF1_Q4s374_TR5wdHyegl8EYZcBleDQXNUtnYY_bWxY9joG5o6LdEEFbyrHresJ5_Ue5gLQKAt2THQz9hMZtl5oGdZymCdNbhMpmnvt_G8B0O26QUIiYPghKxI0rCyA5afQ2InEdIP5YHZtKvgFtGfYF1OL98MjBmo-5Ndx9YwkVkSig&gsessionid=DXLG_Ywm61STBNxkBuH06kidXTAfEAP-FvRF7wSJ0jE60ieaImt4_A
+                - heading "‎네이버 - NAVER 앱 - App Store" [level=3] [ref=f2e560]
+                - generic [ref=f2e566]:
+                  - generic [ref=f2e567]: Apple
+                  - generic [ref=f2e569]: https://apps.apple.com › app › 네이버-naver
+              - button "검색결과에 관한 정보" [ref=f2e575] [cursor=pointer]
+            - generic [ref=f2e582]:
+              - emphasis [ref=f2e583]: 모바일에 최적화된 다양하고 풍부한 정보
+              - text: "! 매일 새로워지는 네이버앱을 만나보세요. 네이버앱은 콘텐츠 유형에 따라 5개의 공간을 제공합니다."
+          - generic [ref=f2e587]:
+            - generic [ref=f2e590]:
+              - link "네이버웍스, 일이 쉬워진다 네이버웍스 https://naver.worksmobile.com" [ref=f2e592] [cursor=pointer]:
+                - /url: /goto?url=CAESWQHEIkXX3N-d2u9cxGFNlVPOFoLjBKsF0I3ZxfGJUO-zIheDCKDFICiN6wAABqgRgr7Wiqqnh06sVLqXTXe_Rx5IVYblsbDg0SkNUAgX5vPx5BLgFRfYd_0V&gsessionid=DXLG_Ywm61STBNxkBuH06kidXTAfEAP-FvRF7wSJ0jE60ieaImt4_A
+                - heading "네이버웍스, 일이 쉬워진다" [level=3] [ref=f2e593]
+                - generic [ref=f2e599]:
+                  - generic [ref=f2e600]: 네이버웍스
+                  - generic [ref=f2e602]: https://naver.worksmobile.com
+              - button "검색결과에 관한 정보" [ref=f2e608] [cursor=pointer]
+            - generic [ref=f2e615]:
+              - emphasis [ref=f2e616]: 네이버웍스는 네이버의 편리함과 기술, 일하는 방식을 담은 통합 업무 플랫폼
+              - text: 입니다. 소통과 협업, 경영지원을 하나의 플랫폼에서 활용하며 생산성을 높여보세요.
+        - generic [ref=f2e618]:
+          - generic [ref=f2e623]:
+            - heading "관련 검색어" [level=2] [ref=f2e625]
+            - generic [ref=f2e627]:
+              - generic [ref=f2e628]:
+                - link "네이버 부동산" [ref=f2e632] [cursor=pointer]:
+                  - /url: /search?sca_esv=c57b39cb8df4d41d&sxsrf=AKL5yDjlJrDePneeOKyCzvENLVWbmECsWg:1796019105042&q=%EB%84%A4%EC%9D%B4%EB%B2%84+%EB%B6%80%EB%8F%99%EC%82%B0&sa=X&ved=2ahUKEwj3i4_GhK-YAxWgJEQIHS3DCZYQ1QJ6BAg2EAE
+                - link "네이버 홈페이지" [ref=f2e646] [cursor=pointer]:
+                  - /url: /search?sca_esv=c57b39cb8df4d41d&sxsrf=AKL5yDjlJrDePneeOKyCzvENLVWbmECsWg:1796019105042&q=%EB%84%A4%EC%9D%B4%EB%B2%84+%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80&sa=X&ved=2ahUKEwj3i4_GhK-YAxWgJEQIHS3DCZYQ1QJ6BAg7EAE
+                - link "네이버 다운로드" [ref=f2e660] [cursor=pointer]:
+                  - /url: /search?sca_esv=c57b39cb8df4d41d&sxsrf=AKL5yDjlJrDePneeOKyCzvENLVWbmECsWg:1796019105042&q=%EB%84%A4%EC%9D%B4%EB%B2%84+%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C&sa=X&ved=2ahUKEwj3i4_GhK-YAxWgJEQIHS3DCZYQ1QJ6BAg6EAE
+                - link "네이버 설치" [ref=f2e674] [cursor=pointer]:
+                  - /url: /search?sca_esv=c57b39cb8df4d41d&sxsrf=AKL5yDjlJrDePneeOKyCzvENLVWbmECsWg:1796019105042&q=%EB%84%A4%EC%9D%B4%EB%B2%84+%EC%84%A4%EC%B9%98&sa=X&ved=2ahUKEwj3i4_GhK-YAxWgJEQIHS3DCZYQ1QJ6BAg5EAE
+              - generic [ref=f2e685]:
+                - link "네이버 홈페이지 PC" [ref=f2e689] [cursor=pointer]:
+                  - /url: /search?sca_esv=c57b39cb8df4d41d&sxsrf=AKL5yDjlJrDePneeOKyCzvENLVWbmECsWg:1796019105042&q=%EB%84%A4%EC%9D%B4%EB%B2%84+%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80+PC&sa=X&ved=2ahUKEwj3i4_GhK-YAxWgJEQIHS3DCZYQ1QJ6BAg3EAE
+                - link "네이버 메일함" [ref=f2e703] [cursor=pointer]:
+                  - /url: /search?sca_esv=c57b39cb8df4d41d&sxsrf=AKL5yDjlJrDePneeOKyCzvENLVWbmECsWg:1796019105042&q=%EB%84%A4%EC%9D%B4%EB%B2%84+%EB%A9%94%EC%9D%BC%ED%95%A8&sa=X&ved=2ahUKEwj3i4_GhK-YAxWgJEQIHS3DCZYQ1QJ6BAg4EAE
+                - link "네이버 무료 다운로드" [ref=f2e717] [cursor=pointer]:
+                  - /url: /search?sca_esv=c57b39cb8df4d41d&sxsrf=AKL5yDjlJrDePneeOKyCzvENLVWbmECsWg:1796019105042&q=%EB%84%A4%EC%9D%B4%EB%B2%84+%EB%AC%B4%EB%A3%8C+%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C&sa=X&ved=2ahUKEwj3i4_GhK-YAxWgJEQIHS3DCZYQ1QJ6BAg1EAE
+                - link "네이버 PC버전 다운로드" [ref=f2e731] [cursor=pointer]:
+                  - /url: /search?sca_esv=c57b39cb8df4d41d&sxsrf=AKL5yDjlJrDePneeOKyCzvENLVWbmECsWg:1796019105042&q=%EB%84%A4%EC%9D%B4%EB%B2%84+PC%EB%B2%84%EC%A0%84+%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C&sa=X&ved=2ahUKEwj3i4_GhK-YAxWgJEQIHS3DCZYQ1QJ6BAg0EAE
+          - navigation [ref=f2e742]:
+            - heading "페이지 탐색" [level=1] [ref=f2e743]
+            - text: "1"
+            - link "2페이지" [ref=f2e746] [cursor=pointer]:
+              - /url: /search?q=%EB%84%A4%EC%9D%B4%EB%B2%84&sca_esv=c57b39cb8df4d41d&sxsrf=AKL5yDjlJrDePneeOKyCzvENLVWbmECsWg:1796019105042&ei=oRMNa7e3AaDJkPIPrYansAk&start=10&sa=N&sstk=AYl2yk990SZwr0PhmEZJ0jr15FJrdXrEwBRMB4j6ZUdcHj-MpIhe0oeINE7sIsUu0omhSBgChtV13fSES1hPbinLW_jlzwLGSxLmrQ&ved=2ahUKEwj3i4_GhK-YAxWgJEQIHS3DCZYQ8tMDegQILhAE
+              - text: "2"
+            - link "3페이지" [ref=f2e748] [cursor=pointer]:
+              - /url: /search?q=%EB%84%A4%EC%9D%B4%EB%B2%84&sca_esv=c57b39cb8df4d41d&sxsrf=AKL5yDjlJrDePneeOKyCzvENLVWbmECsWg:1796019105042&ei=oRMNa7e3AaDJkPIPrYansAk&start=20&sa=N&sstk=AYl2yk990SZwr0PhmEZJ0jr15FJrdXrEwBRMB4j6ZUdcHj-MpIhe0oeINE7sIsUu0omhSBgChtV13fSES1hPbinLW_jlzwLGSxLmrQ&ved=2ahUKEwj3i4_GhK-YAxWgJEQIHS3DCZYQ8tMDegQILhAG
+              - text: "3"
+            - link "4페이지" [ref=f2e750] [cursor=pointer]:
+              - /url: /search?q=%EB%84%A4%EC%9D%B4%EB%B2%84&sca_esv=c57b39cb8df4d41d&sxsrf=AKL5yDjlJrDePneeOKyCzvENLVWbmECsWg:1796019105042&ei=oRMNa7e3AaDJkPIPrYansAk&start=30&sa=N&sstk=AYl2yk990SZwr0PhmEZJ0jr15FJrdXrEwBRMB4j6ZUdcHj-MpIhe0oeINE7sIsUu0omhSBgChtV13fSES1hPbinLW_jlzwLGSxLmrQ&ved=2ahUKEwj3i4_GhK-YAxWgJEQIHS3DCZYQ8tMDegQILhAI
+              - text: "4"
+            - link "5페이지" [ref=f2e752] [cursor=pointer]:
+              - /url: /search?q=%EB%84%A4%EC%9D%B4%EB%B2%84&sca_esv=c57b39cb8df4d41d&sxsrf=AKL5yDjlJrDePneeOKyCzvENLVWbmECsWg:1796019105042&ei=oRMNa7e3AaDJkPIPrYansAk&start=40&sa=N&sstk=AYl2yk990SZwr0PhmEZJ0jr15FJrdXrEwBRMB4j6ZUdcHj-MpIhe0oeINE7sIsUu0omhSBgChtV13fSES1hPbinLW_jlzwLGSxLmrQ&ved=2ahUKEwj3i4_GhK-YAxWgJEQIHS3DCZYQ8tMDegQILhAK
+              - text: "5"
+            - link "6페이지" [ref=f2e754] [cursor=pointer]:
+              - /url: /search?q=%EB%84%A4%EC%9D%B4%EB%B2%84&sca_esv=c57b39cb8df4d41d&sxsrf=AKL5yDjlJrDePneeOKyCzvENLVWbmECsWg:1796019105042&ei=oRMNa7e3AaDJkPIPrYansAk&start=50&sa=N&sstk=AYl2yk990SZwr0PhmEZJ0jr15FJrdXrEwBRMB4j6ZUdcHj-MpIhe0oeINE7sIsUu0omhSBgChtV13fSES1hPbinLW_jlzwLGSxLmrQ&ved=2ahUKEwj3i4_GhK-YAxWgJEQIHS3DCZYQ8tMDegQILhAM
+              - text: "6"
+            - heading [level=2] [ref=f2e756]:
+              - link "다음" [ref=f2e757] [cursor=pointer]:
+                - /url: /search?q=%EB%84%A4%EC%9D%B4%EB%B2%84&sca_esv=c57b39cb8df4d41d&sxsrf=AKL5yDjlJrDePneeOKyCzvENLVWbmECsWg:1796019105042&ei=oRMNa7e3AaDJkPIPrYansAk&start=10&sa=N&sstk=AYl2yk990SZwr0PhmEZJ0jr15FJrdXrEwBRMB4j6ZUdcHj-MpIhe0oeINE7sIsUu0omhSBgChtV13fSES1hPbinLW_jlzwLGSxLmrQ&ved=2ahUKEwj3i4_GhK-YAxWgJEQIHS3DCZYQ8NMDegQILhAO
+        - navigation
+    - contentinfo [ref=f2e760]:
+      - heading "바닥글 링크" [level=1] [ref=f2e761]
+      - generic [ref=f2e765]:
+        - generic [ref=f2e767]:
+          - text: 대한민국
+          - generic [ref=f2e769]:
+            - button "불당동 충청남도 천안시 서북구 - IP 주소 기반" [ref=f2e771] [cursor=pointer]:
+              - generic [ref=f2e772]: 불당동 충청남도 천안시 서북구
+              - generic [ref=f2e774]:
+                - text: "-"
+                - generic [ref=f2e775]: IP 주소 기반
+            - text: "-"
+            - button "위치 업데이트" [ref=f2e777] [cursor=pointer]
+        - generic [ref=f2e780]:
+          - link "도움말" [ref=f2e781] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=ko&fg=1
+          - button "의견 보내기" [ref=f2e783] [cursor=pointer]
+          - link "개인정보처리방침" [ref=f2e785] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=ko&fg=1
+          - link "약관" [ref=f2e786] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=ko&fg=1
