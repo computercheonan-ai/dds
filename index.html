@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="국립중앙박물관 소장품 이미지(공공누리)로 만든 비공식 학습용 체험형 웹 전시 시안입니다. 국립중앙박물관과 무관한 개인 작업입니다.">
+  <title>Museum without Walls — 국립중앙박물관 소장품 웹 전시 (비공식 · 학습용)</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="css/style.css?v=20261201-desktop-detail">
+  <script src="js/gallery-data.js?v=20261201-labels" defer></script>
+  <script src="js/pagoda-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/gallery.js?v=20261201-desktop-detail" defer></script>
+  <script src="js/pagoda.js" defer></script>
+  <script id="hero-engine" src="js/vendor/three-hero.js" defer></script>
+  <script id="hero-model" src="assets/hero/pensive-bodhisattva-data.js" defer></script>
+  <script src="js/hero-3d.js" defer></script>
+  <script src="js/text-reveal.js?v=20261201-detail" defer></script>
+  <script src="js/cursor.js?v=20261201-puzzle" defer></script>
+  <script src="js/puzzle.js?v=20261201-2" defer></script>
+</head>
+<body>
+  <div class="site-loader" role="status" aria-label="전시 불러오는 중">
+    <div class="loader-count" aria-hidden="true"><span class="loader-number">000</span><span class="loader-percent">%</span></div>
+  </div>
+  <script src="js/loader.js"></script>
+  <header class="site-header">
+    <a href="#hero" lang="en">Museum without Walls</a>
+    <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-controls="site-menu" aria-expanded="false"><span aria-hidden="true"></span></button>
+    <nav id="site-menu" aria-label="전시 메뉴" hidden>
+      <a href="#hero"><span>01</span> 금동 반가사유상</a>
+      <a href="#collection"><span>02</span> 소장품 갤러리</a>
+      <a href="#intro"><span>03</span> 전시 소개</a>
+      <a href="#pagoda"><span>04</span> 경천사 십층석탑</a>
+      <a href="#puzzle"><span>05</span> 일월오봉도</a>
+      <a href="#about">About · 출처 안내</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" aria-labelledby="hero-title">
+      <div class="heading">
+        <h1 id="hero-title" lang="en">Museum without<br>Walls</h1>
+        <p>국립중앙박물관 소장품 웹 전시 (비공식 · 학습용)</p>
+      </div>
+      <div class="placeholder hero-image">
+        <span class="hero-placeholder asset-frame"><img class="asset-image" id="hero-poster" src="assets/hero/pensive-bodhisattva.webp" alt="금동 반가사유상, 삼국시대" loading="eager" decoding="async"><span class="asset-path" aria-hidden="true">assets/hero/pensive-bodhisattva.webp</span></span>
+        <canvas class="hero-canvas" role="img" tabindex="0" aria-label="금동 반가사유상, 삼국시대. 드래그 또는 방향키로 회전할 수 있습니다." hidden></canvas>
+      </div>
+      <dl class="object-info">
+        <div><dt>유물 / <span lang="en">Object</span></dt><dd>금동 반가사유상<span lang="en">Gilt-bronze Pensive Bodhisattva</span></dd></div>
+        <div><dt>시대 / <span lang="en">Period</span></dt><dd>삼국시대<span lang="en">Three Kingdoms</span></dd></div>
+        <div><dt>크기 / <span lang="en">Size</span></dt><dd>높이 90.8cm</dd></div>
+        <div><dt>지정 / <span lang="en">Designation</span></dt><dd>국보 · 덕수3312</dd></div>
+      </dl>
+      <div class="hero-links">
+        <a href="#collection"><strong lang="en"><span class="roll-word"><span class="roll-track" data-text="Scroll">Scroll</span></span> <span class="roll-word"><span class="roll-track" data-text="to">to</span></span> <span class="roll-word"><span class="roll-track" data-text="explore ↓">explore ↓</span></span></strong><br>아래로 내려 전시 둘러보기</a>
+        <p><span lang="en">Collection images:</span> 국립중앙박물관 · 공공누리 제1유형</p>
+      </div>
+    </section>
+
+    <section id="collection" aria-labelledby="collection-title">
+      <div class="heading">
+        <h2 id="collection-title" lang="en">The<br>Collection</h2>
+        <p>소장품 갤러리</p>
+      </div>
+      <ul class="gallery" id="gallery"></ul>
+      <div class="collection-detail" id="collection-detail" role="dialog" aria-labelledby="collection-detail-title" hidden>
+        <button type="button" class="collection-detail-close" aria-label="소장품 상세 닫기">×</button>
+        <p class="collection-detail-number"></p>
+        <h3 id="collection-detail-title"></h3>
+        <dl class="collection-detail-info"></dl>
+        <p class="collection-detail-description"></p>
+        <a class="collection-detail-source" target="_blank" rel="noopener">국립중앙박물관 소장품 페이지 보기 ↗</a>
+      </div>
+      <template id="gallery-card">
+        <li>
+          <a target="_blank" rel="noopener">
+            <span class="placeholder asset-frame"><img class="asset-image" alt="" loading="lazy" decoding="async"><span class="asset-path" aria-hidden="true"></span></span>
+            <span class="card-number"></span>
+            <strong class="card-name"></strong>
+            <span class="card-meta"></span>
+          </a>
+        </li>
+      </template>
+    </section>
+
+    <section id="intro" aria-labelledby="intro-title">
+      <div>
+        <div class="heading">
+          <h2 id="intro-title" lang="en">About this<br>Exhibition</h2>
+          <p>전시 소개</p>
+        </div>
+        <div class="intro-copy">
+          <p>국립중앙박물관 소장품을 새로운 방식으로 감상하고 경험하는 비공식<br>체험형 전시 웹사이트입니다.</p>
+          <p lang="en">An unofficial, interactive exhibition website for viewing and experiencing objects<br>from the National Museum of Korea in a new way.</p>
+          <p>국립중앙박물관 소장품의 이미지(공공누리 제1유형)로 만든 비공식 학습용 웹 전시입니다.</p>
+        </div>
+      </div>
+      <div>
+        <figure class="intro-photo" tabindex="0">
+          <div class="placeholder asset-frame hall-image"><img class="asset-image" src="assets/intro/main-hall.webp" alt="국립중앙박물관 상설전시관 역사의 길" loading="lazy" decoding="async"><span class="asset-path" aria-hidden="true">assets/intro/main-hall.webp</span></div>
+          <figcaption class="intro-photo-caption">
+            <p><span lang="en">Location</span> · 국립중앙박물관 상설전시관</p>
+            <strong>역사의 길</strong>
+            <p>전시관 한가운데를 가로지르는 통로. 유리 천장으로 들어온 빛이 양옆 전시실을 잇는다.</p>
+            <span class="intro-photo-rule" aria-hidden="true"></span>
+          </figcaption>
+        </figure>
+        <p class="intro-photo-credit" lang="en">Photo: Tristan Surtel · CC BY-SA 4.0 (Wikimedia Commons)</p>
+      </div>
+    </section>
+
+    <section id="pagoda" aria-labelledby="pagoda-title">
+      <div class="section-top">
+        <div class="heading">
+          <h2 id="pagoda-title" lang="en">Ten-story<br>Stone pagoda</h2>
+          <p>경천사 십층석탑</p>
+        </div>
+        <dl class="object-info">
+          <div><dt>유물 / <span lang="en">Object</span></dt><dd>개성 경천사 터 십층석탑<span lang="en">Ten-story Stone Pagoda from Gyeongcheonsa Temple Site</span></dd></div>
+          <div><dt>시대 / <span lang="en">Period</span></dt><dd>고려 1348년<span lang="en">Goryeo, 1348</span></dd></div>
+          <div><dt>크기 / <span lang="en">Size</span></dt><dd>높이 13.5m</dd></div>
+          <div><dt>지정 / <span lang="en">Designation</span></dt><dd>국보 · 본관6753</dd></div>
+        </dl>
+      </div>
+      <div class="pagoda-layout">
+        <div class="placeholder asset-frame tower-image"><img class="asset-image" src="assets/pagoda/tower.webp" alt="개성 경천사 터 십층석탑, 고려 1348년" loading="lazy" decoding="async"><span class="asset-path" aria-hidden="true">assets/pagoda/tower.webp</span><div class="pagoda-marker" aria-hidden="true"><span class="pagoda-band"></span><span class="pagoda-leader"></span></div></div>
+        <div>
+          <div class="levels" aria-label="석탑 구간">
+            <span class="levels-pill" aria-hidden="true"></span>
+            <button type="button" aria-pressed="true" aria-controls="pagoda-detail">기단부</button>
+            <button type="button" aria-pressed="false" aria-controls="pagoda-detail">탑신 1층</button>
+            <button type="button" aria-pressed="false" aria-controls="pagoda-detail">탑신 2층</button>
+            <button type="button" aria-pressed="false" aria-controls="pagoda-detail">탑신 3층</button>
+            <button type="button" aria-pressed="false" aria-controls="pagoda-detail">탑신 4~10층</button>
+            <button type="button" aria-pressed="false" aria-controls="pagoda-detail">상륜부</button>
+          </div>
+          <div id="pagoda-detail">
+            <figure>
+              <div class="placeholder asset-frame level-image"><img class="asset-image" src="assets/pagoda/level-base.webp" alt="경천사 십층석탑 기단부 부조, 고려" loading="lazy" decoding="async"><span class="asset-path" aria-hidden="true">assets/pagoda/level-base.webp</span></div>
+              <figcaption>기단 부조 — 국립중앙박물관</figcaption>
+            </figure>
+            <h3>기단부 <span lang="en">Stylobate</span></h3>
+            <p>3단으로 쌓은 기단으로, 위에서 보면 아(亞)자 모양입니다. 아래 단에는 사자·용·연꽃이, 가운데 단에는 현장 법사가 불법을 구하러 서역에 다녀오는 『서유기』 이야기가, 맨 위 단에는 서유기 장면과 나한상이 새겨져 있습니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="puzzle" aria-labelledby="puzzle-title">
+      <div class="section-top">
+        <div class="heading">
+          <h2 id="puzzle-title" lang="en">Sun, moon and<br>Five peaks</h2>
+          <p>일월오봉도</p>
+        </div>
+        <dl class="object-info">
+          <div><dt>유물 / <span lang="en">Object</span></dt><dd>일월오봉도<span lang="en">Sun, Moon and Five Peaks</span></dd></div>
+          <div><dt>시대 / <span lang="en">Period</span></dt><dd>조선<span lang="en">Joseon</span></dd></div>
+          <div><dt>크기 / <span lang="en">Size</span></dt><dd>길이 123cm · 너비 54cm</dd></div>
+          <div><dt>소장품번호 / <span lang="en">No.</span></dt><dd>본관11615</dd></div>
+        </dl>
+      </div>
+      <div class="puzzle-status">
+        <span class="puzzle-time">시간 00:00</span><span class="puzzle-moves">이동 0</span><span class="puzzle-solved">맞춘 조각 0/12</span>
+        <button class="puzzle-reset" type="button" disabled>다시 섞기</button>
+      </div>
+      <p class="puzzle-announcement" aria-live="polite"></p>
+      <div class="puzzle-stage" role="group" aria-label="일월오봉도 퍼즐">
+        <div class="puzzle-board placeholder asset-frame">
+          <img class="asset-image" src="assets/puzzle/irworobongdo.webp" alt="일월오봉도, 조선" loading="lazy" decoding="async">
+          <div class="puzzle-cells" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <span class="asset-path" aria-hidden="true">assets/puzzle/irworobongdo.webp</span>
+          <div class="puzzle-markers" hidden></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="about" aria-labelledby="about-title">
+    <div class="footer-content">
+      <h2 id="about-title">About · 출처 안내</h2>
+      <p>이미지 출처: <a href="https://www.museum.go.kr/" target="_blank" rel="noopener">국립중앙박물관 (www.museum.go.kr)</a> · 공공누리 제1유형(출처표시)</p>
+      <ul>
+        <li><a href="https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&amp;searchId=search&amp;relicId=1256" target="_blank" rel="noopener">금동 반가사유상 (덕수3312)</a></li>
+        <li><a href="https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&amp;searchId=search&amp;relicId=4334" target="_blank" rel="noopener">개성 경천사 터 십층석탑 (본관6753)</a></li>
+        <li><a href="https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&amp;searchId=search&amp;relicId=225080" target="_blank" rel="noopener">일월오봉도 (본관11615)</a></li>
+      </ul>
+      <p>01 반가사유상 · 04 석탑 이미지는 배경을 제거해 사용했습니다. 04 석탑 층 사진과 05 일월오봉도는 화면 비율에 맞게 잘라 사용했습니다. 폰트: Pretendard, Inter (SIL OFL).</p>
+      <p>02 소장품 갤러리: 국립중앙박물관 소장품 50점의 이미지 — 모두 공공누리 제1유형(출처표시). 웹용으로 크기를 줄여 사용했습니다.</p>
+      <details>
+        <summary>02 소장품 갤러리 이미지 출처 50점 보기 — 국립중앙박물관 · 공공누리 제1유형</summary>
+        <ol id="gallery-sources"></ol>
+      </details>
+      <p>03 전시 소개 사진: <a href="https://commons.wikimedia.org/wiki/File:Main_hall_of_the_National_Museum_of_Korea.jpg" target="_blank" rel="noopener" lang="en">“Main hall of the National Museum of Korea” by Tristan Surtel</a> — <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> (Wikimedia Commons), 크기 조정·잘라서 사용, 수정본도 CC BY-SA 4.0.</p>
+      <p class="credit">이 사이트는 국립중앙박물관과 무관한 비공식 학습용 시안입니다. · <span lang="en">Unofficial study project, not affiliated with the National Museum of Korea.</span></p>
+    </div>
+  </footer>
+  <div class="exhibit-cursor" aria-hidden="true">
+    <span class="exhibit-cursor-ring"></span>
+    <span class="exhibit-cursor-dot"></span>
+    <span class="exhibit-cursor-hint">커서를 움직여보세요 - <span lang="en">move to cursor</span></span>
+    <span class="exhibit-cursor-hint exhibit-cursor-puzzle-hint">조각을 끌어 맞춰 보세요</span>
+  </div>
+</body>
+</html>
